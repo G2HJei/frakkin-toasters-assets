@@ -1,7 +1,7 @@
 # frakkin-toasters-assets
 
 The images and rulebooks of [Frakkin Toasters](https://github.com/G2HJei/frakkin-toasters), the Battlestar Galactica
-board game online, served by GitHub Pages at `https://g2hjei.github.io/frakkin-toasters-assets/`. The game's
+board game online, served by GitHub Pages at `https://assets.frakkintoasters.com/` (`CNAME`). The game's
 repository holds the same files in its `assets/` folder, which a local run serves instead (its `agents/assets.md`).
 
 - A folder per enum of the game's `core` module, a file per constant named like it (`CrisisCard/WATER_SABOTAGED.webp`),
